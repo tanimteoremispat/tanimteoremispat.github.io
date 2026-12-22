@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tanım · Teorem · İspat</title>
+<meta name="claude:search" content="Bir okul matematik dergisinin tanıtım sitesi taslağı. Ziyaretçi son sayıyı okur, eski sayılara göz atar, yayın ilkelerini ve yazı gönderme kurallarını görür, ayın sorusunu çözer. Petrol mavisi zemin üzerinde köprüler ve graf çizimi, dergi kapağı görünümünde kartlar. Dergi sitesi, yayın arşivi.">
+<meta name="description" content="Tanım · Teorem · İspat: Karaçoban Mehmet Akif Ersoy Ortaokulu’nun her ay yayımlanan matematik dergisi.">
+<meta property="og:title" content="Tanım · Teorem · İspat">
+<meta property="og:description" content="Matematik Yolcularının Dergisi. Ortaokul öğrencilerinin ve öğretmenlerinin kaleminden müfredatın ötesine geçen matematik.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e4f5c'/%3E%3Ctext x='32' y='43' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='30' text-anchor='middle' fill='%23fff'%3ET%3Ctspan fill='%23ff6b4a'%3E%C2%B7%3C/tspan%3ET%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#071e23);--ink:light-dark(#0b2a31,#e4f0f2);--soft:light-dark(#e8f4f5,#0d2f36);--line:light-dark(#cfe3e6,#1d4952);--pet:#0e4f5c;--pet2:#0a3942;--acc:#ff6b4a;--mut:light-dark(#4b666c,#9dbcc2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.08;margin:0 0 .5em}
+h2{font-size:clamp(30px,5vw,44px);font-weight:800}h3{font-size:21px;font-weight:700}
+a{color:inherit}.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--acc);color:#fff;font-weight:700;text-decoration:none;border:0;font:700 17px "Source Sans 3",sans-serif;cursor:pointer}
+.btn.ghost{background:transparent;border:2px solid currentColor;color:inherit}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.note{font-size:14px;color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--pet2);color:#fff}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
+.logo{font:900 17px/1 Archivo,sans-serif;text-decoration:none;letter-spacing:.02em;white-space:nowrap}
+.logo b{color:var(--acc)}
+nav{display:flex;gap:6px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:10px 12px;text-decoration:none;font-weight:600;font-size:15px;border-radius:8px;opacity:.9}
+nav a:hover{background:#ffffff1a;opacity:1}
+@media(max-width:760px){header .wrap{flex-wrap:wrap;gap:0;padding-top:10px}nav{margin-left:-12px;width:calc(100% + 24px)}}
+</style>
+<header><div class="wrap">
+<a class="logo" href="#ana">TANIM <b>·</b> TEOREM <b>·</b> İSPAT</a>
+<nav class="scroll" aria-label="Bölümler">
+<a href="#sayilar">Sayılar</a><a href="#hakkinda">Hakkımızda</a><a href="#soru">Ayın Sorusu</a><a href="#ziyaret">Okul Ziyaretleri</a><a href="#gonder">Yazı Gönder</a><a href="#kunye">Künye</a>
+</nav></div></header>
+
+<style>
+.hero{background:var(--pet);color:#fff;padding:48px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}
+.hero .wrap>div{container-type:inline-size}
+.mast{display:inline-block;text-align:center;font:900 clamp(28px,4.6vw,60px)/.95 Archivo,sans-serif;font-size:clamp(28px,10.5cqi,72px);letter-spacing:-.01em;margin:0 0 22px}
+.mast .d{color:var(--acc)}.mast .l1{display:block;white-space:nowrap}
+.mast .l2{display:flex;align-items:center;gap:.35em;font-size:.72em;margin-top:.14em}
+.mast .l2::before,.mast .l2::after{content:"";flex:1;height:.07em;background:var(--acc)}
+.mast .l2 em{font-style:normal;letter-spacing:.2em;margin-right:-.2em}
+.sub{font-size:20px;opacity:.92;margin:0 0 26px}
+.issue{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;border-top:1px solid #ffffff40;padding-top:20px;margin-bottom:24px}
+.issue strong{font:800 22px Archivo,sans-serif}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.map{width:100%;height:auto;display:block;border-radius:18px;background:#0a3942}
+.cap{font-size:14px;opacity:.85;margin-top:10px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="hero" id="ana"><div class="wrap">
+<div>
+<h1 class="mast"><span class="l1">TANIM <span class="d">·</span> TEOREM</span><span class="l2"><em>İSPAT</em></span></h1>
+<p class="sub">Matematik Yolcularının Dergisi. Her ay, ortaokul öğrencilerinin ve öğretmenlerinin kaleminden müfredatın ötesine geçen matematik.</p>
+<div class="issue"><strong>Sayı 2 · Aralık 2026</strong><span>Kapak konusu: Euler’in Mektupları</span></div>
+<div class="acts"><a class="btn" href="#sayilar" data-oku>Son sayıyı oku</a><a class="btn ghost" href="#gonder">Yazı gönder</a></div>
+</div>
+<figure style="margin:0">
+<svg class="map" viewBox="0 0 600 420" role="img" aria-label="Königsberg haritası: nehir, iki kara parçası, ada ve yedi köprü; üzerinde düğümler ve kenarlarla çizilmiş graf">
+<rect width="600" height="420" fill="#0a3942"/>
+<rect x="0" y="0" width="600" height="132" fill="#d9ecef"/>
+<rect x="0" y="308" width="600" height="112" fill="#d9ecef"/>
+<rect x="0" y="132" width="600" height="176" fill="#2b8294"/>
+<path d="M300 132 Q330 150 360 140 M60 300 Q120 290 180 306 M420 300 Q500 290 590 304 M20 140 Q90 150 150 136" stroke="#7fc0cc" stroke-width="2" fill="none" opacity=".6"/>
+<ellipse cx="230" cy="220" rx="78" ry="42" fill="#d9ecef"/>
+<path d="M600 172 L420 172 Q370 172 370 220 Q370 268 420 268 L600 268 Z" fill="#d9ecef"/>
+<g fill="#ffffff" stroke="#0a3942" stroke-width="2">
+<rect x="186" y="126" width="16" height="60"/><rect x="254" y="126" width="16" height="60"/>
+<rect x="186" y="254" width="16" height="60"/><rect x="254" y="254" width="16" height="60"/>
+<rect x="300" y="212" width="78" height="16"/>
+<rect x="478" y="126" width="16" height="52"/><rect x="478" y="262" width="16" height="52"/>
+</g>
+<g fill="#0e4f5c" opacity=".35"><rect x="40" y="40" width="70" height="40" rx="4"/><rect x="130" y="56" width="50" height="34" rx="4"/><rect x="360" y="36" width="90" height="44" rx="4"/><rect x="480" y="58" width="60" height="30" rx="4"/><rect x="60" y="340" width="80" height="40" rx="4"/><rect x="430" y="340" width="100" height="44" rx="4"/></g>
+<g fill="none" stroke="#ff6b4a" stroke-width="4" stroke-dasharray="9 7" stroke-linecap="round">
+<path d="M230 70 Q180 145 230 220"/><path d="M230 70 Q280 145 230 220"/>
+<path d="M230 370 Q180 295 230 220"/><path d="M230 370 Q280 295 230 220"/>
+<path d="M230 220 L500 220"/><path d="M500 220 Q520 140 230 70"/><path d="M500 220 Q520 300 230 370"/>
+</g>
+<g fill="#ff6b4a" stroke="#fff" stroke-width="4"><circle cx="230" cy="70" r="14"/><circle cx="230" cy="370" r="14"/><circle cx="230" cy="220" r="14"/><circle cx="500" cy="220" r="14"/></g>
+<g font-family="Archivo,sans-serif" font-weight="800" font-size="18" fill="#0a3942"><text x="252" y="64">Kuzey kıyısı</text><text x="252" y="396">Güney kıyısı</text><text x="156" y="226" font-size="15">Ada</text><text x="526" y="258" font-size="15">Doğu</text></g>
+</svg>
+<figcaption class="cap">Yedi köprünün her birinden bir kez geçerek dolaşmak mümkün mü? Euler, kara parçalarını noktaya, köprüleri çizgiye çevirerek cevabı verdi.</figcaption>
+</figure>
+</div></section>
+
+<style>
+.issues{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px}
+.card{display:grid;grid-template-columns:150px minmax(0,1fr);gap:22px;background:var(--soft);border-radius:18px;padding:20px}
+.cover{aspect-ratio:19.5/27;border-radius:6px;padding:12px 10px;color:#fff;display:flex;flex-direction:column;box-shadow:0 10px 24px #0a394233;overflow:hidden;position:relative}
+.cover .m{font:900 15px/1 Archivo,sans-serif;text-align:center}.cover .m i{font-style:normal;color:var(--acc)}.cover .m small{display:block;font-size:11px;margin-top:4px;letter-spacing:.2em;margin-right:-.2em}
+.cover .k{margin-top:auto;font:700 11px/1.2 Archivo,sans-serif;position:relative}
+.cover svg{position:absolute;inset:auto 0 30px 0;width:100%}
+.cover.c2{padding:12px 0 10px}.c2 .m,.c2 .sl,.c2 .k{padding:0 10px}
+.c2 .sl{font-size:8.5px;text-align:center;opacity:.85;margin:5px 0 8px;letter-spacing:.04em}
+.c2 svg{position:static;display:block;width:100%;flex:1;min-height:0;border-block:2px solid #ff6b4a}
+.c2 .k{margin-top:8px;font:600 9.5px/1.2 "Source Sans 3",sans-serif;opacity:1}.c2 .k span{display:block;opacity:.85}
+.c2 .k b{display:block;font:800 15px/1.05 Archivo,sans-serif;margin-top:3px}
+.card ul{margin:8px 0 14px;padding-left:18px;font-size:15.5px}.card li{margin:2px 0}
+.tag{display:inline-block;font-size:13px;font-weight:700;background:var(--acc);color:#fff;border-radius:999px;padding:2px 10px;margin-bottom:8px}
+.next{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.next span{border:1.5px dashed var(--line);border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px}
+@media(max-width:480px){.card{grid-template-columns:minmax(0,1fr)}.cover{max-width:170px}}
+</style>
+<section id="sayilar"><div class="wrap">
+<h2>Sayılar</h2>
+<div class="issues">
+<article class="card">
+<div class="cover c2" style="background:#0e4f5c">
+<div class="m">TANIM <i>·</i> TEOREM<small>İSPAT</small></div>
+<div class="sl">Matematik Yolcularının Dergisi</div>
+<svg viewBox="-57 0 714 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<rect x="-80" width="760" height="420" fill="#d9ecef"/>
+<rect x="-80" y="132" width="760" height="176" fill="#2b8294"/>
+<ellipse cx="230" cy="220" rx="78" ry="42" fill="#d9ecef"/>
+<path d="M680 172 L420 172 Q370 172 370 220 Q370 268 420 268 L680 268 Z" fill="#d9ecef"/>
+<g fill="#fff" stroke="#0a3942" stroke-width="5"><rect x="180" y="120" width="26" height="70"/><rect x="254" y="120" width="26" height="70"/><rect x="180" y="250" width="26" height="70"/><rect x="254" y="250" width="26" height="70"/><rect x="300" y="207" width="78" height="26"/><rect x="474" y="120" width="26" height="62"/><rect x="474" y="258" width="26" height="62"/></g>
+<g fill="none" stroke="#ff6b4a" stroke-width="12" stroke-dasharray="22 16" stroke-linecap="round"><path d="M230 60 Q170 145 230 220"/><path d="M230 60 Q290 145 230 220"/><path d="M230 380 Q170 295 230 220"/><path d="M230 380 Q290 295 230 220"/><path d="M230 220 L500 220"/><path d="M500 220 Q525 135 230 60"/><path d="M500 220 Q525 305 230 380"/></g>
+<g fill="#ff6b4a" stroke="#fff" stroke-width="9"><circle cx="230" cy="60" r="28"/><circle cx="230" cy="380" r="28"/><circle cx="230" cy="220" r="28"/><circle cx="500" cy="220" r="28"/></g>
+</svg>
+<div class="k"><span>Sayı 2 · Aralık 2026</span><b>Euler’in Mektupları</b></div>
+</div>
+<div><span class="tag">Son sayı</span><h3>Sayı 2: Euler’in Mektupları</h3>
+<ul><li>Königsberg’in yedi köprüsü ve graf fikri</li><li>Euler’in φ fonksiyonu</li><li>Möbius şeridine farklı bir bakış</li><li>Fermat asalları, Pick formülü</li><li>Konuk yazarlar: Karaköprü ve Kırımkaya ortaokullarından öğrenciler</li><li>Okul ziyareti sayfası, Olimpiyat Köşesi</li></ul>
+<a class="btn" href="#sayilar" data-oku>Oku</a></div>
+</article>
+<article class="card">
+<div class="cover" style="background:#1d2b4f">
+<div class="m">TANIM <i>·</i> TEOREM<small>İSPAT</small></div>
+<svg viewBox="0 0 120 80" aria-hidden="true"><path d="M60 40 C40 15 15 20 15 40 C15 60 40 65 60 40 C80 15 105 20 105 40 C105 60 80 65 60 40Z" fill="none" stroke="#ff6b4a" stroke-width="5"/></svg>
+<div class="k">Sayı 1 · Kasım 2026<br>Sonsuzluk ve Cantor</div>
+</div>
+<div><h3>Sayı 1: Sonsuzluk ve Cantor</h3>
+<ul><li>Cantor ve sonsuzluk: koyunlarını taşla sayan çoban</li><li>1 neden asal değil?</li><li>Bölünebilme kuralları: 3, 9 ve 7</li><li>Pozitif çarpan sayısı, devirli ondalık sayılar</li><li>Kaprekar sabiti 6174, tek sayıların toplamı</li><li>Paradokslar, zekâ oyunları, Haftanın Sorusu</li></ul>
+<a class="btn" href="#sayilar" data-oku>Oku</a></div>
+</article>
+</div>
+<div class="next"><strong>Yakında:</strong><span>Simetri</span><span>Şifreler</span><span>Harita Boyama</span></div>
+<p class="note" id="okunot" hidden>Okuma bağlantısı (Heyzine) eklendiğinde bu buton dergiyi açacak.</p>
+</div></section>
+
+<style>
+.about{background:var(--soft)}
+.ab{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px}
+.lead{font-size:clamp(20px,2.4vw,24px);line-height:1.45;font-weight:600;margin:0 0 18px}
+.lead em{font-style:normal;color:var(--acc)}
+.ab p{max-width:62ch}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--pet);border-bottom:1px solid var(--line);margin:28px 0}
+.facts div{padding:16px 12px 16px 0}
+.facts b{display:block;font:800 clamp(24px,3.4vw,34px)/1.05 Archivo,sans-serif;color:light-dark(var(--pet),#7fc0cc)}
+.facts span{font-size:14.5px;color:var(--mut)}
+.sign{display:flex;gap:16px;align-items:center;margin-top:8px}
+.sign i{flex:none;display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--pet);color:#fff;font:900 19px Archivo,sans-serif;font-style:normal}
+.sign b{display:block;font:800 19px Archivo,sans-serif}
+.sign span{display:block;font-size:15px;color:var(--mut);line-height:1.4}
+.rules{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.rules li{background:var(--bg);border-radius:14px;padding:14px 18px;border-left:4px solid var(--acc)}
+.rules b{display:block;font-family:Archivo,sans-serif}
+.team{margin-top:22px;background:var(--pet);color:#fff;border-radius:14px;padding:16px 18px}
+.team b{font-family:Archivo,sans-serif}
+.team p{margin:4px 0 0;font-size:15.5px;opacity:.92}
+@media(max-width:860px){.ab{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.facts{grid-template-columns:minmax(0,1fr)}.facts div{border-bottom:1px solid var(--line)}}
+</style>
+<section class="about" id="hakkinda"><div class="wrap ab">
+<div>
+<h2>Sınıfta sorulan “neden?” sorusunun dergisi</h2>
+<p class="lead">Tanım · Teorem · İspat, Erzurum Karaçoban’daki Mehmet Akif Ersoy Ortaokulu’nda, derste konuşulan soruların sayfaya taşınmasıyla doğdu. Amacımız not değil, <em>yorum</em>: bir öğrencinin bir sonucun neden doğru olduğunu kendi cümleleriyle anlatabilmesi.</p>
+<p>Dergi hem öğrencilere hem öğretmenlere seslenir. Konular ortaokul diliyle yazılır ama müfredatın sınırında durmaz; her sayıda bir kapak konusu, öğrenci çalışmaları, öğretmen yazıları ve TÜBİTAK olimpiyat düzeyinde sorular yer alır.</p>
+<p>Okul dönemi boyunca her ay basılı olarak yayımlanır ve okullara ulaştırılır. Yazarlarımız yazdıklarını başka okullarda akranlarına da anlatır; böylece dergi yalnızca okunan bir yayın olmaktan çıkar, birebir matematik kültürü oluşturan ve ispatı yayan bir yayına dönüşür.</p>
+<div class="facts">
+<div><b>Her ay</b><span>okul dönemi boyunca</span></div>
+<div><b>Konuk</b><span>yazarlara açık, farklı okul ve illerden</span></div>
+<div><b>Basılı</b><span>19,5 × 27 cm, okullara dağıtılır</span></div>
+</div>
+<div class="sign"><i>MY</i><div><b>Muhammed YALIN</b><span>Matematik Öğretmeni · Yayın sorumlusu ve bilimsel editör</span><span>Mehmet Akif Ersoy Ortaokulu, Karaçoban / Erzurum</span></div></div>
+</div>
+<div>
+<h3>Yayın ilkelerimiz</h3>
+<ul class="rules">
+<li><b>Her ay bir sayı</b>Düzenli yayın, derginin sözüdür.</li>
+<li><b>Öğrencinin sesi korunur</b>Öğrenci yazıları kendi ifadesine sadık kalır; yalnızca hatalar düzeltilir.</li>
+<li><b>Öğretmen yazıları olduğu gibi</b>Yalnızca yazım ve noktalama düzeltilir; diğer notlar yazarına iletilir.</li>
+<li><b>Tekrar yok</b>Bir konu daha derinden ele alınabilir ama aynı soru, kılık değiştirmiş hâliyle bile, ikinci kez sorulmaz.</li>
+<li><b>Öğrenci mahremiyeti</b>Web sürümünde öğrenci adları baş harfle yazılır, öğrencilerin yüzleri gösterilmez.</li>
+</ul>
+<div class="team"><b>Çekirdek yazar ekibi: Y. Ç., A. D., Z. S., Ş. E.</b><p>Her sayıda bunlara farklı okul ve illerden konuk yazarlar katılır.</p></div>
+</div>
+</div></section>
+
+<style>
+.q{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.figs{display:flex;gap:28px;justify-content:center;flex-wrap:wrap}
+.figs figure{margin:0;text-align:center;font-weight:700}
+.figs svg{width:150px;height:auto}
+details{background:var(--soft);border-radius:14px;padding:4px 18px;margin-top:12px}
+summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+@media(max-width:760px){.q{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="soru"><div class="wrap q">
+<div>
+<h2>Ayın Sorusu</h2>
+<p class="lead" style="font-size:20px">Kalemi kâğıttan kaldırmadan ve hiçbir çizginin üzerinden iki kez geçmeden çatılı evi çizebilirsiniz. Peki çatısını kaldırıp yalnızca köşegenli kareyi çizmeye çalışırsanız?</p>
+<p>Hangisi çizilebilir, hangisi çizilemez? Nedenini Euler’in köprü fikriyle açıklayın.</p>
+<details><summary>İpucu</summary><p>Her köşeye kaç çizgi geliyor, sayın. Bir köşeye gelen çizgi sayısı tek ise ne olur?</p></details>
+<details><summary>Cevap</summary><p>Çatılı evde tek sayıda çizgi gelen yalnızca iki köşe vardır (alt köşeler); çizime birinden başlanır, diğerinde bitirilir. Köşegenli karede ise dört köşenin her birine 3 çizgi gelir. Tek dereceli köşe sayısı 2’den fazla olduğu için tek hamlede çizilemez.</p></details>
+</div>
+<div class="figs">
+<figure><svg viewBox="0 0 120 150" aria-hidden="true"><g fill="none" stroke="var(--pet)" stroke-width="4" stroke-linejoin="round" style="stroke:light-dark(#0e4f5c,#7fc0cc)"><path d="M15 60 L60 15 L105 60 L105 140 L15 140 Z M15 60 L105 60 M15 60 L105 140 M105 60 L15 140"/></g><g fill="#ff6b4a"><circle cx="15" cy="140" r="7"/><circle cx="105" cy="140" r="7"/></g></svg><figcaption>Çatılı ev</figcaption></figure>
+<figure><svg viewBox="0 0 120 150" aria-hidden="true"><g fill="none" stroke-width="4" style="stroke:light-dark(#0e4f5c,#7fc0cc)"><path d="M15 50 L105 50 L105 140 L15 140 Z M15 50 L105 140 M105 50 L15 140"/></g><g fill="#ff6b4a"><circle cx="15" cy="50" r="7"/><circle cx="105" cy="50" r="7"/><circle cx="15" cy="140" r="7"/><circle cx="105" cy="140" r="7"/></g></svg><figcaption>Köşegenli kare</figcaption></figure>
+</div>
+</div></section>
+
+<style>
+.visit{background:var(--pet);color:#fff}
+.vg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px;margin-top:24px}
+.v{background:#ffffff14;border-radius:16px;padding:20px}
+.v .ph{aspect-ratio:16/10;border-radius:10px;background:repeating-linear-gradient(135deg,#ffffff10 0 12px,#ffffff06 12px 24px);display:grid;place-items:center;font-size:14px;opacity:.85;margin-bottom:14px;text-align:center;padding:10px}
+.v b{font-family:Archivo,sans-serif;font-size:19px;display:block}
+</style>
+<section class="visit" id="ziyaret"><div class="wrap">
+<h2>Okul Ziyaretleri</h2>
+<p style="max-width:62ch">Yazarlarımız yazdıklarını başka okullarda akranlarına anlatıyor. Sayı 2’den itibaren her ay farklı okulların öğrencileri, seçilen bir ev sahibi okulda yazılarını sunuyor.</p>
+<div class="vg">
+<div class="v"><div class="ph">Fotoğraf alanı (yüzler gizlenmiş)</div><b>Merkez Fatih Ortaokulu</b>Aralık 2026 · Sayı 1 yazarları yazılarını sundu.</div>
+<div class="v"><div class="ph">Sıradaki ziyaret</div><b>Ev sahibi okul belirlenecek</b>Sayı 2 yazarlarının sunumu.</div>
+</div>
+</div></section>
+
+<style>
+.send{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--acc);color:#fff;font:800 18px Archivo,sans-serif}
+.mail{background:var(--soft);border-radius:18px;padding:24px}
+.mail code{font-size:19px;font-weight:700;overflow-wrap:anywhere}
+@media(max-width:860px){.send{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="gonder"><div class="wrap send">
+<div>
+<h2>Yazı Gönder</h2>
+<p>Dergi, başka okullardan ve illerden öğrenci ve öğretmen yazılarına açıktır. Çekirdek ekip dışındaki yazarlar dergide <b>Konuk Yazar</b> olarak yer alır.</p>
+<ol class="steps">
+<li><div><b>Konuyu seçin.</b> Mümkünse sayının kapak konusuyla bağlantılı olsun; matematiksel olarak sağlam her yazı değerlendirilir.</div></li>
+<li><div><b>Kendi cümlelerinizle yazın.</b> Bir ya da iki sayfa yeterli. Şekil ve çizimleri ayrıca ekleyin.</div></li>
+<li><div><b>Öğrenciler için veli izni.</b> Yazıyla birlikte velinin yayın izni de gönderilir.</div></li>
+<li><div><b>E-postayla gönderin.</b> Adınızı, okulunuzu ve sınıfınızı yazmayı unutmayın.</div></li>
+</ol>
+</div>
+<div class="mail">
+<h3>Başvuru adresi</h3>
+<p><a href="mailto:tanim.teorem.ispat@gmail.com"><code>tanim.teorem.ispat@gmail.com</code></a></p>
+<p class="note">Yazınızı ve öğrenciler için veli iznini bu adrese gönderebilirsiniz.</p>
+<button class="btn" id="kopya" type="button">Adresi kopyala</button>
+<p class="note" id="kopyanot" aria-live="polite"></p>
+</div>
+</div></section>
+
+<style>
+footer{background:var(--pet2);color:#e4f0f2;padding:48px 0 36px}
+.kg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:24px}
+.kg dt{font-size:14px;opacity:.75}.kg dd{margin:0 0 14px;font-weight:600}
+.fl{font:900 24px/1 Archivo,sans-serif;margin-bottom:20px}.fl b{color:var(--acc)}
+</style>
+<footer id="kunye"><div class="wrap">
+<div class="fl">TANIM <b>·</b> TEOREM <b>·</b> İSPAT</div>
+<div class="kg">
+<dl><dt>Yayın sorumlusu ve bilimsel editör</dt><dd>Muhammed YALIN, Matematik Öğretmeni</dd><dt>Yayımlayan</dt><dd>Muhammed YALIN<br>Mehmet Akif Ersoy Ortaokulu, Karaçoban / Erzurum</dd></dl>
+<dl><dt>Baskı</dt><dd>Vizetek Yayıncılık</dd><dt>Yayın sıklığı</dt><dd>Aylık (okul dönemi boyunca)</dd><dt>İletişim</dt><dd>tanim.teorem.ispat@gmail.com</dd></dl>
+<dl><dt>ISSN</dt><dd>Başvuru aşamasında</dd><dt>Basılı sürüm</dt><dd>19,5 × 27 cm</dd></dl>
+</div>
+<p class="note" style="color:#9dbcc2;margin-top:12px">© 2026 Tanım · Teorem · İspat. Dergi içeriği izinsiz çoğaltılamaz.</p>
+</div></footer>
+
+<script>
+{
+const okuNot=document.getElementById('okunot');
+document.querySelectorAll('[data-oku]').forEach(a=>a.addEventListener('click',()=>{okuNot.hidden=false}));
+const k=document.getElementById('kopya'),kn=document.getElementById('kopyanot');
+k.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.querySelector('.mail code').textContent);kn.textContent='Kopyalandı.'}catch(e){kn.textContent='Kopyalanamadı; adresi elle seçebilirsiniz.'}});
+}
+</script>
+</body>
+</html>
